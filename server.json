@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.magi-2-ai/magi-2-ai",
+  "title": "MAGI-2 AI Studio MCP Server",
+  "description": "Zero-auth MAGI-2 (480B) MCP: 6-field prompt builder, 14 cr/s cost math, 20-ref plans & comparisons.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/magi-2-ai/magi-2-ai",
+    "source": "github"
+  },
+  "websiteUrl": "https://magi-2-ai.com/developers",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://magi-2-ai.com/mcp"
+    }
+  ]
+}
